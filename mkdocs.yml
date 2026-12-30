@@ -1,0 +1,38 @@
+site_name: RadioKociaMuzyka - dokumentacja
+site_url: https://radiokociamuzyka.readthedocs.io/pl/latest/
+site_description: Czym jest Radio Kocia Muzyka, co tworzy i jak pracuje
+repo_url: https://github.com/radiokociamuzyka/RKM
+edit_uri: edit/main/docs/
+
+docs_dir: docs
+# w tym katalogu leżą też narzędzia, które dokumentację budują
+exclude_docs: |
+  *.py
+  *.toml
+  *.lock
+  *.txt
+  Taskfile.yml
+
+nav:
+  - Start: index.md
+  - O nas: about.md
+  - Model TriStar: tristar.md
+  - Projekty: projekty.md
+  - Jak to działa: infrastruktura.md
+  - Jak pracujemy: praca.md
+  - Decyzje i pytania: decyzje.md
+  - Słownik: slownik.md
+
+theme: 
+  name: readthedocs
+  color_mode: dark
+  logo: https://avatars.githubusercontent.com/u/207432944?s=64&v=4
+
+markdown_extensions:
+  - def_list
+  - toc:
+      permalink: true
+
+validation:
+  links:
+    anchors: warn
